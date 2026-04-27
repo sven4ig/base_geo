@@ -1,0 +1,28 @@
+# geosite.dat — список доменов для правил маршрутизации HAPP Proxy
+# Формат: один домен/маска в строке
+
+# Local services
+localhost
+*.local
+*.lan
+
+# Infrastructure
+ntp.org
+pool.ntp.org
+*.cloudflare-dns.com
+
+# Collaboration / code
+github.com
+*.github.com
+gitlab.com
+*.gitlab.com
+
+# Media / social
+youtube.com
+*.youtube.com
+telegram.org
+*.telegram.org
+
+# Example internal domains (замените на ваши домены)
+corp.example
+*.corp.example
